@@ -1,0 +1,125 @@
+[
+    {
+        "id": "hedgehog-workshop",
+        "day": "15",
+        "month": "Feb",
+        "title": "Hedgehog Protection Workshop",
+        "time": "10:00 AM - 12:00 PM",
+        "audience": "All Ages",
+        "description": "Learn how to create a hedgehog-friendly garden! This hands-on workshop covers building hedgehog houses, identifying hedgehog signs, and understanding their conservation needs. Perfect for families who want to help protect our spiny friends.",
+        "price": "£12 adult / £8 child",
+        "capacity": "25 spots (18 left)",
+        "meetingPoint": "Education Room",
+        "bring": [
+            "Notebook for taking notes",
+            "Gloves (or we'll provide)",
+            "Camera for photos"
+        ],
+        "tips": "Some supplies provided. Refreshments included. Family ticket available: £30 (2 adults + 2 children).",
+        "badge": "family",
+        "badgeText": "Family Friendly"
+    },
+    {
+        "id": "badger-watch",
+        "day": "22",
+        "month": "Feb",
+        "title": "Badger Watch Evening",
+        "time": "7:00 PM - 9:30 PM",
+        "audience": "Ages 8+",
+        "description": "Experience the magic of watching badgers emerge from their sett at dusk. Our expert guides will share fascinating insights about badger behavior, social structure, and conservation. Bring warm clothes and binoculars!",
+        "price": "£18 (£15 concessions)",
+        "capacity": "15 spots (8 left)",
+        "meetingPoint": "Car Park",
+        "bring": [
+            "Warm layers of clothing",
+            "Torch with red filter",
+            "Binoculars (optional)",
+            "Flask of hot drink"
+        ],
+        "tips": "Limited capacity for minimal disturbance. Silence is essential during badger watching. We'll walk to the viewing point together.",
+        "badge": "kids",
+        "badgeText": "Kids 8+"
+    },
+    {
+        "id": "owl-encounters",
+        "day": "01",
+        "month": "Mar",
+        "title": "Owl Encounters Experience",
+        "time": "2:00 PM - 4:00 PM",
+        "audience": "All Ages",
+        "description": "Get up close with our resident barn owls and tawny owls. Learn about their unique adaptations for silent flight, incredible hunting abilities, and the conservation challenges they face. Photo opportunities available!",
+        "price": "£20 per person",
+        "capacity": "30 spots (22 left)",
+        "meetingPoint": "Main Aviary",
+        "bring": [
+            "Camera (no flash please)",
+            "Comfortable shoes",
+            "Questions for our handlers!"
+        ],
+        "tips": "Family ticket available: £60 (2 adults + 2 children). Professional handlers will be present for safe photo opportunities.",
+        "badge": "family",
+        "badgeText": "Family Friendly"
+    },
+    {
+        "id": "red-squirrel-talk",
+        "day": "08",
+        "month": "Mar",
+        "title": "Red Squirrel Conservation Talk",
+        "time": "6:00 PM - 7:30 PM",
+        "audience": "Adults",
+        "description": "Join conservation experts to discuss the challenges facing Britain's native red squirrels and ongoing efforts to protect them. Learn about habitat management, grey squirrel control, and how you can contribute to red squirrel conservation.",
+        "price": "Free (donations welcome)",
+        "capacity": "40 spots (31 left)",
+        "meetingPoint": "Lecture Hall",
+        "bring": [
+            "Notebook (optional)",
+            "Your questions about conservation",
+            "Passion for wildlife!"
+        ],
+        "tips": "Q&A session included after the talk. Refreshments will be served. Perfect for anyone interested in wildlife conservation.",
+        "badge": "adults",
+        "badgeText": "Adults Only"
+    },
+    {
+        "id": "photography-workshop",
+        "day": "15",
+        "month": "Mar",
+        "title": "Wildlife Photography Workshop",
+        "time": "9:00 AM - 3:00 PM",
+        "audience": "Ages 12+",
+        "description": "Capture stunning wildlife images! This full-day workshop covers camera settings, composition techniques, and ethical wildlife photography practices. Suitable for beginners and intermediate photographers. Bring your own camera (DSLR, mirrorless, or smartphone).",
+        "price": "£45 (includes lunch)",
+        "capacity": "12 spots (5 left)",
+        "meetingPoint": "Visitor Centre 8:45 AM",
+        "bring": [
+            "Camera (any type welcome)",
+            "Spare batteries & memory card",
+            "Tripod (if you have one)",
+            "Weather-appropriate clothing"
+        ],
+        "tips": "Small group size ensures personalized instruction. All skill levels welcome - from smartphone to DSLR users. Lunch provided.",
+        "badge": "workshop",
+        "badgeText": "Workshop"
+    },
+    {
+        "id": "nature-walk",
+        "day": "22",
+        "month": "Mar",
+        "title": "Spring Nature Walk",
+        "time": "11:00 AM - 1:00 PM",
+        "audience": "All Ages",
+        "description": "Celebrate the arrival of spring with a guided nature walk through our woodland trails. Spot emerging wildflowers, listen for birdsong, and look for signs of wildlife awakening from winter. Wellingtons recommended!",
+        "price": "£8 adult / £5 child",
+        "capacity": "30 spots (20 left)",
+        "meetingPoint": "Main Entrance Gate",
+        "bring": [
+            "Wellingtons or waterproof boots",
+            "Rain jacket (just in case)",
+            "Field guide (optional)",
+            "Water bottle"
+        ],
+        "tips": "Free for children under 5. Route is approx 2 miles, mostly flat terrain. Perfect for families and nature enthusiasts of all ages.",
+        "badge": "family",
+        "badgeText": "Family Friendly"
+    }
+]

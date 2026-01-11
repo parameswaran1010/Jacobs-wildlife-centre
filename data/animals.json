@@ -1,0 +1,128 @@
+[
+    {
+        "id": "hedgehog",
+        "name": "European Hedgehog",
+        "description": "The European hedgehog is a small, spiny mammal that's a common sight in British gardens. These nocturnal creatures are important for controlling pests and are beloved garden visitors. Sadly, hedgehog populations have declined significantly in recent decades due to habitat loss and road traffic.",
+        "habitat": "Gardens, woodlands, grasslands, and hedgerows",
+        "diet": "Insects, worms, slugs, snails, and occasionally fruit",
+        "conservation": "Vulnerable - UK population has declined by 50% since 2000",
+        "funFacts": [
+            "Hedgehogs have around 5,000-7,000 spines on their back",
+            "They can run up to 6 feet per second",
+            "Baby hedgehogs are called 'hoglets'",
+            "They hibernate during winter months"
+        ],
+        "kidsTips": [
+            "🦔 Leave a small gap in your garden fence so hedgehogs can visit!",
+            "🍎 Never give hedgehogs milk - they love cat food and water instead",
+            "🏠 Build a hedgehog house with leaves and twigs in a quiet corner",
+            "🌙 Hedgehogs come out at night, so use a torch to spot them gently"
+        ],
+        "image": "assets/images/hedgehog.jpg"
+    },
+    {
+        "id": "badger",
+        "name": "European Badger",
+        "description": "The European badger is one of Britain's most iconic mammals with distinctive black and white facial stripes. These social animals live in underground networks called setts, which can be used by badger families for generations. They are mainly nocturnal and play a vital role in maintaining woodland ecosystems.",
+        "habitat": "Woodlands, hedgerows, grasslands, and suburban areas",
+        "diet": "Earthworms, insects, small mammals, fruits, and roots",
+        "conservation": "Least Concern - Protected under UK law",
+        "funFacts": [
+            "A badger's home is called a 'sett' and can have over 100 metres of tunnels",
+            "Badgers are excellent diggers with powerful claws",
+            "They can live up to 14 years in the wild",
+            "One badger can eat 200 earthworms in a single night"
+        ],
+        "kidsTips": [
+            "🦡 Look for badger paw prints in muddy areas - they have 5 toes!",
+            "🌳 Badger setts have large entrances with piles of soil outside",
+            "👃 Badgers have an amazing sense of smell but poor eyesight",
+            "🌟 The best time to see badgers is just after sunset in summer"
+        ],
+        "image": "assets/images/European_badger.jpg"
+    },
+    {
+        "id": "barn-owl",
+        "name": "Barn Owl",
+        "description": "The barn owl is a beautiful bird of prey with a distinctive heart-shaped face and silent flight. These elegant hunters are most active at dawn and dusk, using their exceptional hearing to locate prey in complete darkness. Barn owls are important for controlling rodent populations in farmland areas.",
+        "habitat": "Farmland, grasslands, marshes, and open countryside",
+        "diet": "Small mammals (mainly voles and mice), shrews, and occasionally small birds",
+        "conservation": "Vulnerable - Amber listed in the UK",
+        "funFacts": [
+            "Barn owls can locate prey in complete darkness using sound alone",
+            "They have special feathers that make their flight almost silent",
+            "One barn owl family can eat over 3,000 rodents per year",
+            "They don't hoot - they make a screeching sound instead"
+        ],
+        "kidsTips": [
+            "🦉 Listen for their screechy calls at night - not a hoot!",
+            "🏚️ Barn owls love old barns and farm buildings to nest in",
+            "🎨 Their heart-shaped face helps direct sound to their ears",
+            "✈️ Watch them fly low over fields hunting for mice"
+        ],
+        "image": "assets/images/barn-owl.jpg"
+    },
+    {
+        "id": "red-squirrel",
+        "name": "Red Squirrel",
+        "description": "The red squirrel is Britain's native squirrel species and a conservation priority. With their distinctive russet coat and tufted ears, they're smaller than the introduced grey squirrel. Red squirrels are declining due to competition from grey squirrels and disease, making conservation efforts crucial for their survival.",
+        "habitat": "Coniferous and mixed woodlands, particularly in Scotland and northern England",
+        "diet": "Seeds, nuts (especially hazelnuts and pine cones), fungi, and tree bark",
+        "conservation": "Endangered in England & Wales, Near Threatened in Scotland",
+        "funFacts": [
+            "Red squirrels can find food buried beneath a foot of snow",
+            "Their ear tufts grow longer in winter",
+            "They can leap distances of up to 2 metres between trees",
+            "Red squirrels don't hibernate but may stay in their dreys during severe weather"
+        ],
+        "kidsTips": [
+            "🐿️ Look for nibbled pine cones on the ground - red squirrels strip them neatly!",
+            "🌰 They love hazelnuts and leave a smooth hole when eating them",
+            "🏡 Their nests are called 'dreys' and look like balls of twigs in trees",
+            "🔴 Spot the difference: red squirrels are smaller with cute ear tufts!"
+        ],
+        "image": "assets/images/red-squirrel.jpg"
+    },
+    {
+        "id": "red-deer",
+        "name": "Red Deer",
+        "description": "The red deer is Britain's largest land mammal and a majestic sight in the wild. Males (stags) are known for their impressive antlers which they shed and regrow each year. During autumn, the distinctive roaring of stags during the rutting season can be heard across moorlands and forests. Red deer are important for maintaining woodland structure through browsing.",
+        "habitat": "Moorlands, forests, woodlands, and grasslands across the UK",
+        "diet": "Grasses, heather, woody plants, tree bark, and agricultural crops",
+        "conservation": "Least Concern - Population managed in some areas",
+        "funFacts": [
+            "A male red deer's antlers can weigh up to 15kg",
+            "Red deer can run at speeds of up to 45 mph",
+            "The roar of a stag can be heard from over 1 mile away",
+            "Females (hinds) give birth to a single calf, usually in June"
+        ],
+        "kidsTips": [
+            "🦌 Look for deer tracks - they look like two half-moon shapes",
+            "🎺 Listen for stag roars in autumn - it sounds like a trumpet!",
+            "👑 Only male deer (stags) grow antlers, and they fall off every year",
+            "👶 Baby deer are called calves and have white spots for camouflage"
+        ],
+        "image": "assets/images/red-deer.jpg"
+    },
+    {
+        "id": "red-fox",
+        "name": "Red Fox",
+        "description": "The red fox is Britain's only wild canid and one of the most adaptable mammals. These intelligent animals have successfully colonized urban areas alongside their traditional rural habitats. Foxes are important for controlling rodent and rabbit populations. Despite being called 'red' foxes, their color can vary from reddish-brown to golden.",
+        "habitat": "Diverse habitats including woodlands, grasslands, mountains, and urban areas",
+        "diet": "Small mammals, birds, insects, earthworms, fruit, and human food waste in cities",
+        "conservation": "Least Concern - Widespread and common throughout the UK",
+        "funFacts": [
+            "Foxes use Earth's magnetic field to hunt prey under snow",
+            "They can make over 40 different sounds",
+            "A fox's tail is called a 'brush' and helps with balance",
+            "Urban foxes have learned to look both ways before crossing roads"
+        ],
+        "kidsTips": [
+            "🦊 Foxes say 'what does the fox say?' - they bark, scream, and yip!",
+            "👣 Look for fox poo (scat) on paths - they use it to mark territory",
+            "🏙️ You might see foxes in your garden or local park at night",
+            "👃 Foxes have an amazing sense of smell and can hear mice underground"
+        ],
+        "image": "assets/images/Red_Fox.jpg"
+    }
+]

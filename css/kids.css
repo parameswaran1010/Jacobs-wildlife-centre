@@ -1,0 +1,194 @@
+/* Kids' Tips Section Styling - High Contrast, Playful Design */
+
+.kids-tips-section {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ffd93d 50%, #6bcf7f 100%);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xl);
+    margin-top: var(--space-2xl);
+    box-shadow: var(--shadow-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Playful background pattern */
+.kids-tips-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.kids-tips-section>* {
+    position: relative;
+    z-index: 1;
+}
+
+.kids-tips-title {
+    font-family: 'Fredoka', 'Comic Sans MS', cursive;
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: var(--space-xl);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.kids-tips-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.kids-tip-item {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    font-family: 'Fredoka', 'Comic Sans MS', cursive;
+    font-size: var(--font-size-lg);
+    color: #2d3436;
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-relaxed);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all var(--transition-base);
+    cursor: pointer;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    border: 3px solid transparent;
+}
+
+.kids-tip-item:hover,
+.kids-tip-item:focus {
+    transform: scale(1.05) rotate(-1deg);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    border-color: #ff6b6b;
+}
+
+.kids-tip-item:nth-child(odd):hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* High contrast buttons */
+.kids-button {
+    min-width: 48px;
+    min-height: 48px;
+    padding: var(--space-md) var(--space-xl);
+    font-family: 'Fredoka', 'Comic Sans MS', cursive;
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+    border: 4px solid #ffffff;
+    border-radius: var(--radius-full);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.kids-button:hover,
+.kids-button:focus {
+    transform: scale(1.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, #ee5a6f, #ff6b6b);
+}
+
+.kids-button:active {
+    transform: scale(0.95);
+}
+
+/* Emoji styling for visual engagement */
+.kids-tip-item::first-line {
+    font-size: var(--font-size-2xl);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .kids-tips-section {
+        padding: var(--space-lg);
+    }
+
+    .kids-tips-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .kids-tip-item {
+        font-size: var(--font-size-base);
+        padding: var(--space-md);
+    }
+
+    .kids-button {
+        font-size: var(--font-size-lg);
+        padding: var(--space-sm) var(--space-lg);
+    }
+}
+
+/* Animation for tip appearance */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.kids-tip-item {
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+.kids-tip-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.kids-tip-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.kids-tip-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.kids-tip-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.kids-tip-item:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.kids-tip-item:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+/* Accessibility - focus indicators */
+.kids-tip-item:focus-visible,
+.kids-button:focus-visible {
+    outline: 4px solid #ffd93d;
+    outline-offset: 4px;
+}

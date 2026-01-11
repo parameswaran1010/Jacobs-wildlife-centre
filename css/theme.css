@@ -1,0 +1,147 @@
+:root {
+  /* Color Palette - Light Mode */
+  --color-primary: #2d6a4f;
+  --color-primary-dark: #1a4d2e;
+  --color-primary-light: #52b788;
+  --color-secondary: #f4a261;
+  --color-secondary-dark: #e76f51;
+  
+  --color-background: #ffffff;
+  --color-surface: #f8f9fa;
+  --color-surface-dark: #e9ecef;
+  
+  --color-text: #212529;
+  --color-text-secondary: #6c757d;
+  --color-text-inverse: #ffffff;
+  
+  --color-border: #dee2e6;
+  --color-shadow: rgba(0, 0, 0, 0.1);
+  
+  --color-success: #52b788;
+  --color-warning: #f4a261;
+  --color-danger: #e63946;
+  --color-info: #457b9d;
+  
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  
+  /* Typography */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-heading: 'Poppins', var(--font-family-base);
+  
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 var(--color-shadow);
+  --shadow-md: 0 4px 6px -1px var(--color-shadow);
+  --shadow-lg: 0 10px 15px -3px var(--color-shadow);
+  --shadow-xl: 0 20px 25px -5px var(--color-shadow);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+  
+  /* Z-index */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal: 1040;
+  --z-tooltip: 1050;
+  
+  /* Layout */
+  --nav-height-mobile: 64px;
+  --nav-height-tablet: 72px;
+  --max-width-container: 1200px;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #52b788;
+    --color-primary-dark: #2d6a4f;
+    --color-primary-light: #74c69d;
+    --color-secondary: #f4a261;
+    --color-secondary-dark: #e76f51;
+    
+    --color-background: #1a1a1a;
+    --color-surface: #2d2d2d;
+    --color-surface-dark: #242424;
+    
+    --color-text: #f8f9fa;
+    --color-text-secondary: #adb5bd;
+    --color-text-inverse: #212529;
+    
+    --color-border: #495057;
+    --color-shadow: rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Dark Mode Override (when toggled manually) */
+[data-theme="dark"] {
+  --color-primary: #52b788;
+  --color-primary-dark: #2d6a4f;
+  --color-primary-light: #74c69d;
+  --color-secondary: #f4a261;
+  --color-secondary-dark: #e76f51;
+  
+  --color-background: #1a1a1a;
+  --color-surface: #2d2d2d;
+  --color-surface-dark: #242424;
+  
+  --color-text: #f8f9fa;
+  --color-text-secondary: #adb5bd;
+  --color-text-inverse: #212529;
+  
+  --color-border: #495057;
+  --color-shadow: rgba(0, 0, 0, 0.3);
+}
+
+/* Light Mode Override (when toggled manually) */
+[data-theme="light"] {
+  --color-primary: #2d6a4f;
+  --color-primary-dark: #1a4d2e;
+  --color-primary-light: #52b788;
+  --color-secondary: #f4a261;
+  --color-secondary-dark: #e76f51;
+  
+  --color-background: #ffffff;
+  --color-surface: #f8f9fa;
+  --color-surface-dark: #e9ecef;
+  
+  --color-text: #212529;
+  --color-text-secondary: #6c757d;
+  --color-text-inverse: #ffffff;
+  
+  --color-border: #dee2e6;
+  --color-shadow: rgba(0, 0, 0, 0.1);
+}
